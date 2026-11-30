@@ -392,10 +392,16 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-29"
   ],
   "current_daily_streak": {
-    "duration": 0
+    "duration": 1,
+    "readingMarketplace": 1,
+    "utcEndTime": "2026-11-29T08:00:00.000Z",
+    "start": "2026-11-29T00:00:00.000Z",
+    "end": "2026-11-29T00:00:00.000Z",
+    "ttl": 1796016445
   },
   "longest_daily_streak": {
     "duration": 82,
@@ -405,12 +411,12 @@
     "end": "2026-02-08T00:00:00.000Z"
   },
   "current_weekly_streak": {
-    "duration": 3,
+    "duration": 4,
     "readingMarketplace": 1,
-    "utcEndTime": "2026-11-26T08:00:00.000Z",
+    "utcEndTime": "2026-11-29T08:00:00.000Z",
     "start": "2026-11-10T00:00:00.000Z",
-    "end": "2026-11-26T00:00:00.000Z",
-    "ttl": 1795927900
+    "end": "2026-11-29T00:00:00.000Z",
+    "ttl": 1796016445
   },
   "longest_weekly_streak": {
     "duration": 58,
@@ -1381,7 +1387,7 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 33,
+    "daysLeftInCurrentChallenge": 32,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 8,
     "achievementsDisplayAttributes": [
