@@ -396,15 +396,16 @@
     "2026-11-29",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "current_daily_streak": {
-    "duration": 1,
+    "duration": 2,
     "readingMarketplace": 1,
-    "utcEndTime": "2026-12-08T08:00:00.000Z",
+    "utcEndTime": "2026-12-09T08:00:00.000Z",
     "start": "2026-12-08T00:00:00.000Z",
-    "end": "2026-12-08T00:00:00.000Z",
-    "ttl": 1796806210
+    "end": "2026-12-09T00:00:00.000Z",
+    "ttl": 1796905138
   },
   "longest_daily_streak": {
     "duration": 82,
@@ -416,10 +417,10 @@
   "current_weekly_streak": {
     "duration": 5,
     "readingMarketplace": 1,
-    "utcEndTime": "2026-12-08T08:00:00.000Z",
+    "utcEndTime": "2026-12-09T08:00:00.000Z",
     "start": "2026-11-10T00:00:00.000Z",
-    "end": "2026-12-08T00:00:00.000Z",
-    "ttl": 1796806210
+    "end": "2026-12-09T00:00:00.000Z",
+    "ttl": 1796905138
   },
   "longest_weekly_streak": {
     "duration": 58,
@@ -1398,35 +1399,35 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 22,
+    "daysLeftInCurrentChallenge": 21,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 9,
     "achievementsDisplayAttributes": [
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SilverReader_bdec94f5-5d3d-3fda-b52d-15f65b3780ba.png",
         "quantity": 1,
-        "title": "银牌读者",
+        "title": "Silver Reader",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
         "quantity": 0,
-        "title": "金牌读者",
+        "title": "Gold Reader",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_PerfectMonth_e5821412-1fd6-358c-8689-16cc0f2d6682.png",
         "quantity": 0,
-        "title": "完美读书月",
+        "title": "Perfect Month",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": true
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_BestoftheYear_44437083-dd49-3fc5-9f10-daec027275aa.png",
         "quantity": 0,
-        "title": "年度最佳",
+        "title": "Best of the Year",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       }
